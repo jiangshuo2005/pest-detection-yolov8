@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+*.pt
+*.pth
+*.zip
+datasets/
+runs/
+run/
+!results/

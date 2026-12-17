@@ -1,0 +1,6 @@
+train: ./datasets/pest/train/images
+val: ./datasets/pest/valid/images
+test: ./datasets/pest/test/images
+
+nc: 3
+names: ['Adult', 'Larvae', 'Pupae']
